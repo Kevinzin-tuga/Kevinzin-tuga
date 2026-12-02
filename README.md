@@ -1,4 +1,4 @@
-
+ 
 <div align="center">
 
 [![Minecraft Mods](https://img.shields.io/badge/Minecraft_Mods-Fabric-7FFFD4?style=for-the-badge&labelColor=080B0E&logo=minecraft&logoColor=7FFFD4)](#)
@@ -22,7 +22,7 @@
 
 Right now my work is split into three areas:
 
-- **Minecraft mods/plugins** — Client-side Fabric mods and server plugins that help server developers and players. Published on CurseForge, including **AutoLoot Selector** and **MapArt Maker** (under construction), with over **100 downloads!**
+- **Minecraft mods/plugins** — Client-side Fabric mods and server plugins that help server developers and players. Published on CurseForge, including **AutoLoot Selector** and **TDAH Helper**, with over **100 downloads!**
 - **Discord Bots** — Bots designed to help growing communities, currently previewing a multifunctional bot with several useful features.
 - **Minecraft Design/Builds** — Designing textures and images for future projects, building worlds, cities, houses, castles and much more.
 - **Languages** — Portuguese, English and Spanish.
@@ -77,6 +77,31 @@ An upcoming Minecraft Fabric mod focused on Map Art creation, bringing new possi
 <tr>
 <td colspan="2" valign="top">
 
+### TDAH Helper
+
+![Minecraft](https://img.shields.io/badge/MINECRAFT-1.21.11-7FFFD4?style=for-the-badge&labelColor=080B0E)
+![Platform](https://img.shields.io/badge/PLATFORM-FABRIC_CLIENT--SIDE-7FFFD4?style=for-the-badge&labelColor=080B0E)
+![Status](https://img.shields.io/badge/PROJECT-NEW_MOD-7FFFD4?style=flat&labelColor=080B0E)
+
+A client-side Fabric mod designed to help players stay focused during long Minecraft building sessions. Created with players with ADHD in mind, while remaining useful for anyone who wants a more structured building experience.
+
+- **Build zones** — Create a 10×10, 20×20, 50×50, 100×100 or fully custom area, with an invisible boundary to keep you on task.
+- **Distraction control** — Block distracting commands such as `/tpa`, `/home` and `/warp` while focus mode is active.
+- **Focus alerts** — Three escalating inactivity warnings, ending with an alarm and a pulsing red screen.
+- **Session tools** — Focus timer, configurable breaks and a reward when you complete a session.
+- **Clean HUD** — Keep your coordinates, distance to the zone and current task visible.
+- **In-game configuration** — Customize the experience in English or Portuguese.
+
+Runs entirely on your own client — no server installation required. Requires Fabric Loader and Fabric API.
+
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Fabric](https://img.shields.io/badge/FABRIC-7FFFD4?style=for-the-badge&labelColor=080B0E)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### Discord Bot
 
 ![Status](https://img.shields.io/badge/STATUS-COMING_SOON-7FFFD4?style=for-the-badge&labelColor=080B0E)
@@ -100,6 +125,7 @@ A multifunctional Discord bot currently in development, designed to help communi
 | Project | Description | Platform |
 |---|---|---|
 | AutoLoot Selector | Loot management and selection mod | Fabric |
+| TDAH Helper | Focus tools and build-zone assistance for Minecraft building sessions | Fabric (Client-side) |
 | MapArt Maker | Map Art creation tools (under construction) | Fabric |
 | More projects | More projects coming soon... | Minecraft |
 
