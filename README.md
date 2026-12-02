@@ -79,9 +79,10 @@ An upcoming Minecraft Fabric mod focused on Map Art creation, bringing new possi
 
 ### TDAH Helper
 
-![Minecraft](https://img.shields.io/badge/MINECRAFT-1.21.11-7FFFD4?style=for-the-badge&labelColor=080B0E)
-![Platform](https://img.shields.io/badge/PLATFORM-FABRIC_CLIENT--SIDE-7FFFD4?style=for-the-badge&labelColor=080B0E)
-![Status](https://img.shields.io/badge/PROJECT-NEW_MOD-7FFFD4?style=flat&labelColor=080B0E)
+![Version](https://img.shields.io/badge/VERSION-1.0.0-7FFFD4?style=for-the-badge&labelColor=080B0E)
+![Minecraft](https://img.shields.io/badge/MINECRAFT-1.21.10%20%7C%201.21.11%20%7C%2026.2%20%7C%2026.3-7FFFD4?style=for-the-badge&labelColor=080B0E)
+
+![CurseForge](https://img.shields.io/badge/CURSEFORGE-PUBLISHED-7FFFD4?style=flat&labelColor=080B0E)
 
 A client-side Fabric mod designed to help players stay focused during long Minecraft building sessions. Created with players with ADHD in mind, while remaining useful for anyone who wants a more structured building experience.
 
