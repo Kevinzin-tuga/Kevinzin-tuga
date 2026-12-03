@@ -22,7 +22,7 @@
 
 Right now my work is split into three areas:
 
-- **Minecraft mods/plugins** — Client-side Fabric mods and server plugins that help server developers and players. Published on CurseForge, including **AutoLoot Selector** and **TDAH Helper**, with over **100 downloads!**
+- **Minecraft mods/plugins** — Client-side Fabric mods and server plugins that help server developers and players. Published on CurseForge, including **AutoLoot Selector**, with **TDAH Helper** awaiting CurseForge approval.
 - **Discord Bots** — Bots designed to help growing communities, currently previewing a multifunctional bot with several useful features.
 - **Minecraft Design/Builds** — Designing textures and images for future projects, building worlds, cities, houses, castles and much more.
 - **Languages** — Portuguese, English and Spanish.
@@ -77,12 +77,12 @@ An upcoming Minecraft Fabric mod focused on Map Art creation, bringing new possi
 <tr>
 <td colspan="2" valign="top">
 
-### TDAH Helper
+### [TDAH Helper](https://www.curseforge.com/minecraft/mc-mods/tdah-helper)
 
 ![Version](https://img.shields.io/badge/VERSION-1.0.0-7FFFD4?style=for-the-badge&labelColor=080B0E)
 ![Minecraft](https://img.shields.io/badge/MINECRAFT-1.21.10%20%7C%201.21.11%20%7C%2026.2%20%7C%2026.3-7FFFD4?style=for-the-badge&labelColor=080B0E)
 
-![CurseForge](https://img.shields.io/badge/CURSEFORGE-PUBLISHED-7FFFD4?style=flat&labelColor=080B0E)
+![CurseForge](https://img.shields.io/badge/CURSEFORGE-PENDING_APPROVAL-7FFFD4?style=flat&labelColor=080B0E)
 
 A client-side Fabric mod designed to help players stay focused during long Minecraft building sessions. Created with players with ADHD in mind, while remaining useful for anyone who wants a more structured building experience.
 
