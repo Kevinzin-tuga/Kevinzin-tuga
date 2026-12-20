@@ -76,7 +76,7 @@ An upcoming Minecraft Fabric mod focused on Map Art creation, bringing new possi
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### [TDAH Helper](https://www.curseforge.com/minecraft/mc-mods/tdah-helper)
 
@@ -85,38 +85,36 @@ An upcoming Minecraft Fabric mod focused on Map Art creation, bringing new possi
 
 ![CurseForge](https://img.shields.io/badge/CURSEFORGE-PUBLISHED-7FFFD4?style=flat&labelColor=080B0E)
 
-A client-side Fabric mod designed to help players stay focused during long Minecraft building sessions. Created with players with ADHD in mind, while remaining useful for anyone who wants a more structured building experience.
+A client-side Fabric mod that helps players stay focused during long Minecraft building sessions. Made with ADHD players in mind, but useful for anyone who wants fewer distractions.
 
-- **Build zones** — Create a 10×10, 20×20, 50×50, 100×100 or fully custom area, with an invisible boundary to keep you on task.
-- **Distraction control** — Block distracting commands such as `/tpa`, `/home` and `/warp` while focus mode is active.
-- **Focus alerts** — Three escalating inactivity warnings, ending with an alarm and a pulsing red screen.
-- **Session tools** — Focus timer, configurable breaks and a reward when you complete a session.
-- **Clean HUD** — Keep your coordinates, distance to the zone and current task visible.
-- **In-game configuration** — Customize the experience in English or Portuguese.
+- **Build zones** — 10×10, 20×20, 50×50, 100×100 or custom areas.
+- **Focus mode** — Blocks distracting commands such as `/tpa`, `/home` and `/warp`.
+- **Alerts** — Three inactivity warning levels, with an alarm and pulsing red screen.
+- **Session tools** — Focus timer, configurable breaks, rewards and a customizable HUD.
 
-Runs entirely on your own client — no server installation required. Requires Fabric Loader and Fabric API.
+Runs on the client only. Requires Fabric Loader and Fabric API.
 
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Fabric](https://img.shields.io/badge/FABRIC-7FFFD4?style=for-the-badge&labelColor=080B0E)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### [Folder-size-analyzer](https://github.com/Kevinzin-tuga/Folder-size-analyzer)
 
 ![Python](https://img.shields.io/badge/PYTHON-DESKTOP_TOOL-111111?style=for-the-badge&labelColor=080808&logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS-111111?style=for-the-badge&labelColor=080808)
 
-A lightweight visual folder-size analyzer built with Python and Tkinter. It scans the subfolders of a selected directory, sorts them by size and displays each result with a percentage bar.
+A lightweight Python desktop tool that shows how much space each subfolder uses, with a clear visual breakdown.
 
-- **Folder analysis** — Calculates the size of each immediate subfolder, including its nested files and folders.
-- **Visual breakdown** — Displays sizes and relative percentages with clear progress bars.
-- **Folder picker** — Choose any directory directly from the app.
-- **Quick setup** — PowerShell installer creates the `Folders` command and can also update the tool from GitHub.
+- **Folder analysis** — Scans subfolders and their contents.
+- **Size sorting** — Lists the largest folders first.
+- **Visual bars** — Shows folder sizes and their percentage of the total.
+- **Quick access** — Choose a folder in the app or run it with the `Folders` command.
 
-[View source code ↗](https://github.com/Kevinzin-tuga/Folder-size-analyzer)
+Built with Python and Tkinter. Includes a PowerShell installer that adds the command to your PATH and can update the tool from GitHub.
+
+[View repository ↗](https://github.com/Kevinzin-tuga/Folder-size-analyzer)
 
 </td>
 </tr>
