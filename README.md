@@ -12,7 +12,7 @@
 
 <br>
 
-*Minecraft Developer • Plugin Developer • Builder*
+*Developer • Python Tools • Minecraft Mods & Plugins • Builder*
 
 </div>
 
@@ -20,9 +20,10 @@
 
 ## About me
 
-Right now my work is split into three areas:
+My work combines software development, Minecraft projects and creative tools:
 
 - **Minecraft mods/plugins** — Client-side Fabric mods and server plugins that help server developers and players. Published on CurseForge, including **AutoLoot Selector**, with **TDAH Helper** awaiting CurseForge approval.
+- **Python Tools** — Practical desktop utilities, including [Folder-size-analyzer](https://github.com/Kevinzin-tuga/Folder-size-analyzer), a visual tool for checking subfolder sizes and disk usage.
 - **Discord Bots** — Bots designed to help growing communities, currently previewing a multifunctional bot with several useful features.
 - **Minecraft Design/Builds** — Designing textures and images for future projects, building worlds, cities, houses, castles and much more.
 - **Languages** — Portuguese, English and Spanish.
@@ -80,7 +81,7 @@ An upcoming Minecraft Fabric mod focused on Map Art creation, bringing new possi
 ### [TDAH Helper](https://www.curseforge.com/minecraft/mc-mods/tdah-helper)
 
 ![Version](https://img.shields.io/badge/VERSION-1.0.0-7FFFD4?style=for-the-badge&labelColor=080B0E)
-![Minecraft](https://img.shields.io/badge/MINECRAFT-1.21.10%20%7C%201.21.11%20%7C%2026.2%20%7C%2026.3-7FFFD4?style=for-the-badge&labelColor=080B0E)
+![Minecraft](https://img.shields.io/badge/MINECRAFT-1.21.10%20%7C%201.21.11%20%7C%2026.1%20%7C%2026.2-7FFFD4?style=for-the-badge&labelColor=080B0E)
 
 ![CurseForge](https://img.shields.io/badge/CURSEFORGE-PENDING_APPROVAL-7FFFD4?style=flat&labelColor=080B0E)
 
@@ -97,6 +98,25 @@ Runs entirely on your own client — no server installation required. Requires F
 
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Fabric](https://img.shields.io/badge/FABRIC-7FFFD4?style=for-the-badge&labelColor=080B0E)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Folder-size-analyzer](https://github.com/Kevinzin-tuga/Folder-size-analyzer)
+
+![Python](https://img.shields.io/badge/PYTHON-DESKTOP_TOOL-111111?style=for-the-badge&labelColor=080808&logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS-111111?style=for-the-badge&labelColor=080808)
+
+A lightweight visual folder-size analyzer built with Python and Tkinter. It scans the subfolders of a selected directory, sorts them by size and displays each result with a percentage bar.
+
+- **Folder analysis** — Calculates the size of each immediate subfolder, including its nested files and folders.
+- **Visual breakdown** — Displays sizes and relative percentages with clear progress bars.
+- **Folder picker** — Choose any directory directly from the app.
+- **Quick setup** — PowerShell installer creates the `Folders` command and can also update the tool from GitHub.
+
+[View source code ↗](https://github.com/Kevinzin-tuga/Folder-size-analyzer)
 
 </td>
 </tr>
@@ -130,6 +150,12 @@ A multifunctional Discord bot currently in development, designed to help communi
 | MapArt Maker | Map Art creation tools (under construction) | Fabric |
 | More projects | More projects coming soon... | Minecraft |
 
+### Python Tools
+
+| Project | Description | Platform |
+|---|---|---|
+| [Folder-size-analyzer](https://github.com/Kevinzin-tuga/Folder-size-analyzer) | Visual subfolder size analyzer with percentage bars | Python / Tkinter |
+
 ### Discord & Automation
 
 | Project | Description | Status |
@@ -144,6 +170,7 @@ A multifunctional Discord bot currently in development, designed to help communi
 
 ### Programming Languages
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
