@@ -114,7 +114,7 @@ A lightweight Python desktop tool that shows how much space each subfolder uses,
 
 Built with Python and Tkinter. Includes a PowerShell installer that adds the command to your PATH and can update the tool from GitHub.
 
-[View repository ↗](https://github.com/Kevinzin-tuga/Folder-size-analyzer)
+[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY_↗-111111?style=for-the-badge&labelColor=070B0F)](https://github.com/Kevinzin-tuga/Folder-size-analyzer)
 
 </td>
 </tr>
