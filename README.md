@@ -12,7 +12,7 @@
 
 <br>
 
-*Developer • Python Tools • Minecraft Mods & Plugins • Builder*
+*Developer • Windows Desktop Apps • Python Tools • Minecraft Mods & Plugins • Builder*
 
 </div>
 
@@ -23,7 +23,8 @@
 My work combines software development, Minecraft projects and creative tools:
 
 - **Minecraft mods/plugins** — Client-side Fabric mods and server plugins that help server developers and players. Published on CurseForge, including **AutoLoot Selector** and **TDAH Helper**.
-- **Python Tools** — Practical desktop utilities, including [Folder-size-analyzer](https://github.com/Kevinzin-tuga/Folder-size-analyzer), a visual tool for checking subfolder sizes and disk usage.
+- **Windows Desktop Apps** — Building desktop software such as [DeskBoxels](https://github.com/Kevinzin-tuga/DeskBoxels), a customizable Windows organizer for files, folders, shortcuts and notes.
+- **Python Tools** — Practical utilities, including [Folder-size-analyzer](https://github.com/Kevinzin-tuga/Folder-size-analyzer), for visualizing subfolder sizes and disk usage.
 - **Discord Bots** — Bots designed to help growing communities, currently previewing a multifunctional bot with several useful features.
 - **Minecraft Design/Builds** — Designing textures and images for future projects, building worlds, cities, houses, castles and much more.
 - **Languages** — Portuguese, English and Spanish.
@@ -121,6 +122,38 @@ Built with Python and Tkinter. Includes a PowerShell installer that adds the com
 <tr>
 <td colspan="2" valign="top">
 
+<p>
+<a href="https://github.com/Kevinzin-tuga/DeskBoxels"><img src="https://raw.githubusercontent.com/Kevinzin-tuga/DeskBoxels/main/assets/icon.png" alt="DeskBoxels app icon" width="82" align="left" /></a>
+<a href="https://github.com/Kevinzin-tuga/DeskBoxels"><strong>DeskBoxels</strong></a><br />
+<sub>Windows Desktop Organizer · First official release v1.0.0</sub>
+</p>
+<br clear="left" />
+
+[![Release](https://img.shields.io/badge/RELEASE-v1.0.0-7FFFD4?style=for-the-badge&labelColor=080B0E)](https://github.com/Kevinzin-tuga/DeskBoxels/releases/tag/v1.0.0)
+[![Windows](https://img.shields.io/badge/WINDOWS-10%20%7C%2011-7FFFD4?style=for-the-badge&labelColor=080B0E&logo=windows&logoColor=7FFFD4)](https://github.com/Kevinzin-tuga/DeskBoxels/releases)
+[![Python](https://img.shields.io/badge/PYTHON-3.12-7FFFD4?style=for-the-badge&labelColor=080B0E&logo=python&logoColor=7FFFD4)](https://www.python.org/)
+[![PyQt6](https://img.shields.io/badge/UI-PyQt6-7FFFD4?style=for-the-badge&labelColor=080B0E)](https://www.riverbankcomputing.com/software/pyqt/)
+[![License](https://img.shields.io/badge/LICENSE-MIT-7FFFD4?style=for-the-badge&labelColor=080B0E)](https://github.com/Kevinzin-tuga/DeskBoxels/blob/main/LICENSE)
+
+A free, lightweight and customizable desktop organizer that turns files, folders, shortcuts and quick notes into sleek floating boxes on your Windows desktop.
+
+- **Three box types** — Normal Boxes support drag-and-drop, search, sorting and favorites; Notes Boxes provide an auto-saving notepad; Recycle Boxes send dropped items directly to the Windows Recycle Bin.
+- **Visual customization** — Solid colors, gradients, rainbow styles, custom backgrounds, adjustable opacity, a full color picker and animated borders.
+- **Smart desktop behavior** — Auto-hide, double-click collapse, snap-to-grid, Windows auto-start and Eco Mode to reduce CPU, RAM and battery usage.
+- **Quick access & workspaces** — Open the quick launcher with `Ctrl+Alt+B` and switch between separate profiles such as Work and Gaming.
+- **Flexible item management** — Choose whether removed items return to the Desktop or are only removed from the box list; create folders and `.txt` files inside boxes.
+- **Language & backups** — Six languages, searchable language selection, and JSON configuration export/import. Lock icons adapt to the Windows Light/Dark theme.
+
+Built with Python 3.12, PyQt6 and Pillow, packaged with PyInstaller and Inno Setup 6, with GitHub Actions for automated builds. The installer handles both fresh installs and updates while preserving settings in `Documents/DeskBoxels_Config.json`.
+
+[![Download DeskBoxels Setup](https://img.shields.io/badge/DOWNLOAD-DeskBoxels--Setup.exe-111111?style=for-the-badge&labelColor=080B0E)](https://github.com/Kevinzin-tuga/DeskBoxels/releases/download/v1.0.0/DeskBoxels-Setup.exe)
+[View repository ↗](https://github.com/Kevinzin-tuga/DeskBoxels)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### Discord Bot
 
 ![Status](https://img.shields.io/badge/STATUS-COMING_SOON-7FFFD4?style=for-the-badge&labelColor=080B0E)
@@ -153,6 +186,7 @@ A multifunctional Discord bot currently in development, designed to help communi
 | Project | Description | Platform |
 |---|---|---|
 | [Folder-size-analyzer](https://github.com/Kevinzin-tuga/Folder-size-analyzer) | Visual subfolder size analyzer with percentage bars | Python / Tkinter |
+| [DeskBoxels](https://github.com/Kevinzin-tuga/DeskBoxels) | Customizable floating desktop boxes for files, notes and shortcuts | Python / PyQt6 · Windows 10/11 |
 
 ### Discord & Automation
 
@@ -169,6 +203,11 @@ A multifunctional Discord bot currently in development, designed to help communi
 ### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-306998?style=for-the-badge)
+![PyInstaller](https://img.shields.io/badge/PyInstaller-3776AB?style=for-the-badge)
+![Inno Setup](https://img.shields.io/badge/Inno_Setup-2F4F4F?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
