@@ -122,10 +122,11 @@ Built with Python and Tkinter. Includes a PowerShell installer that adds the com
 <tr>
 <td colspan="2" valign="top">
 
-<a href="https://github.com/Kevinzin-tuga/DeskBoxels"><img src="https://raw.githubusercontent.com/Kevinzin-tuga/DeskBoxels/main/assets/icon.png" alt="DeskBoxels app icon" width="96" align="left" /></a>
+<div align="center">
+<a href="https://github.com/Kevinzin-tuga/DeskBoxels"><img src="https://raw.githubusercontent.com/Kevinzin-tuga/DeskBoxels/main/assets/icon.png" alt="DeskBoxels app icon" width="112" /></a>
 <h2><a href="https://github.com/Kevinzin-tuga/DeskBoxels">DeskBoxels</a></h2>
 <p>Windows Desktop Organizer · First official release · v1.0.0</p>
-<br clear="left" />
+</div>
 
 [![Release](https://img.shields.io/badge/RELEASE-v1.0.0-7FFFD4?style=for-the-badge&labelColor=080B0E)](https://github.com/Kevinzin-tuga/DeskBoxels/releases/tag/v1.0.0)
 [![Windows](https://img.shields.io/badge/WINDOWS-10%20%7C%2011-7FFFD4?style=for-the-badge&labelColor=080B0E&logo=windows&logoColor=7FFFD4)](https://github.com/Kevinzin-tuga/DeskBoxels/releases)
