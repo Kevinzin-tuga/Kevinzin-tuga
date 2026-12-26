@@ -203,16 +203,19 @@ A multifunctional Discord bot currently in development, designed to help communi
 ### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Pillow](https://img.shields.io/badge/Pillow-306998?style=for-the-badge)
-![PyInstaller](https://img.shields.io/badge/PyInstaller-3776AB?style=for-the-badge)
-![Inno Setup](https://img.shields.io/badge/Inno_Setup-2F4F4F?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
+
+### Desktop Development
+
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-306998?style=for-the-badge)
+![PyInstaller](https://img.shields.io/badge/PyInstaller-3776AB?style=for-the-badge)
+![Inno Setup](https://img.shields.io/badge/Inno_Setup-2F4F4F?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ### Minecraft Development
 
